@@ -1,0 +1,112 @@
+div.div6{
+    height: 500px;
+    width: 100px;
+    background-color: aliceblue;
+    border: 2px solid rgb(95, 144, 234);
+    margin: auto;
+}
+
+
+div.div5{
+    height: 10px;
+    width: 100%;
+    background-color: rgb(95, 144, 234);
+}
+
+
+div.div4{
+    height: 10px;
+    width: 100%;
+    background-color: rgb(95, 144, 234);
+}
+
+
+p{
+    text-shadow: 2px 2px 5px blue;
+}
+
+
+div.div3{
+    height: 10px;
+    width: 100%;
+    background-color: rgb(95, 144, 234);
+}
+
+
+div.div2{
+    height: 100px;
+    width: 500px;
+    background-color:aliceblue;
+    border: 2px solid rgb(95, 144, 234);
+    margin: auto;
+}
+
+
+div.div1{
+    height: 10px;
+    width: 100%;
+    background-color: rgb(95, 144, 234);
+}
+
+
+h2.header2{
+    text-shadow: 2px 2px 5px blue;
+    border: 2px solid rgb(95, 144, 234);
+    text-align: center;
+    width: 500px;
+    margin: auto;
+    border-radius: 12px;
+    padding: 5px;
+    background-color: aliceblue;
+}
+
+h1.header1{
+    text-shadow: 2px 2px 5px blue;
+    border: 2px solid rgb(95, 144, 234);
+    text-align: center;
+    width: 500px;
+    margin: auto;
+    border-radius: 12px;
+    padding: 5px;
+    background-color: aliceblue;
+}
+
+
+p.Normal{
+    border: 2px solid rgb(95, 144, 234);
+    text-align: center;
+    padding: 5px;
+    background-color: aliceblue;
+    width: 500px;
+    margin: auto;
+}
+
+p.Round{
+    border: 2px solid rgb(95, 144, 234);
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: aliceblue;
+    width: 500px;
+    margin: auto;
+}
+
+p.Rounder{
+    border: 2px solid rgb(95, 144, 234);
+    text-align: center;
+    border-radius: 8px;
+    padding: 5px;
+    background-color: aliceblue;
+    width: 500px;
+    margin: auto;
+}
+
+p.Roundest{
+    border: 2px solid rgb(95, 144, 234);
+    text-align: center;
+    border-radius: 12px;
+    padding: 5px;
+    background-color: aliceblue;
+    width: 500px;
+    margin: auto;
+}
